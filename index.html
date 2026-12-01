@@ -44,8 +44,10 @@ nav.menu a:hover{background:var(--grau)}
 .tabelle th,.tabelle td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--linie)}
 .tabelle th{background:var(--grau);color:var(--blau);font-size:.85rem}
 .tabelle tbody tr:last-child td{border-bottom:0}
-a.plan{display:block;max-width:640px}
-a.plan img{display:block;width:100%;height:auto;border:1px solid var(--linie);border-radius:6px}
+.plaene{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
+.plaene figure{margin:0}
+.plaene h3{margin-top:0}
+.plaene img{display:block;height:340px;width:auto;max-width:100%;border:1px solid var(--linie);border-radius:6px;background:#fff}
 .checkliste ul{list-style:none;margin:0;padding:0}
 .checkliste li{border-bottom:1px solid var(--linie)}
 .checkliste label{display:flex;gap:12px;align-items:flex-start;padding:9px 2px;cursor:pointer}
@@ -82,6 +84,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 }
 @media (max-width:720px){
  .raster,.hotels{grid-template-columns:1fr}
+ .plaene figure{width:100%}
+ .plaene img{height:auto;width:100%}
  dl.daten{grid-template-columns:1fr;gap:0}
  dl.daten dt{margin-top:8px}
  ul.termine li{flex-direction:column;gap:2px}
@@ -157,11 +161,21 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <dt>Standnummer</dt><dd><strong>236</strong></dd>
       <dt>Standgrösse</dt><dd>4 m²</dd>
     </dl>
-    <h3>Lageplan</h3>
-    <a class="plan" href="lageplan.png" target="_blank" rel="noopener" title="Lageplan in voller Grösse öffnen">
-      <img src="lageplan.png" alt="Lageplan CHEESEAFFAIR 2027 mit dem SONDI-Stand Nr. 236 orange markiert">
-    </a>
-    <p class="hinweis">Unser Stand 236 ist orange markiert. Zum Vergrössern auf den Plan klicken.</p>
+    <div class="plaene">
+      <figure>
+        <h3>Lageplan</h3>
+        <a href="lageplan.png" target="_blank" rel="noopener" title="Lageplan in voller Grösse öffnen">
+          <img src="lageplan.png" alt="Lageplan CHEESEAFFAIR 2027 mit dem SONDI-Stand Nr. 236 orange markiert">
+        </a>
+      </figure>
+      <figure>
+        <h3>Standskizze</h3>
+        <a href="standskizze.png" target="_blank" rel="noopener" title="Standskizze in voller Grösse öffnen">
+          <img src="standskizze.png" alt="Standskizze mit Platzierung von Lagafors Low Pressure System, Kohlhoff-SONDI-Wand und Gansow Gmatic 50 BTX 60">
+        </a>
+      </figure>
+    </div>
+    <p class="hinweis">Unser Stand 236 ist im Lageplan orange markiert. Zum Vergrössern auf ein Bild klicken.</p>
   </section>
 
   <section class="karte" id="dresscode">
@@ -204,7 +218,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <section class="karte breit" id="aufbau">
     <h2>Aufbauslot</h2>
     <dl class="daten">
-      <dt>Datum</dt><dd><span class="folgt">Informationen folgen</span></dd>
+      <dt>Aufbauzeiten</dt><dd>Sonntag, 7. Februar 2027, 16:00 – 20:00 Uhr<br>Montagmorgen, 8. Februar 2027, 07:00 – 09:00 Uhr</dd>
       <dt>Fahrzeug</dt><dd><span class="folgt">Informationen folgen</span></dd>
       <dt>Buchungscode</dt><dd><span class="folgt">Informationen folgen</span></dd>
       <dt>Abfahrt</dt><dd><span class="folgt">Informationen folgen</span></dd>
@@ -216,7 +230,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <section class="karte breit" id="abbau">
     <h2>Abbauslot</h2>
     <dl class="daten">
-      <dt>Datum</dt><dd><span class="folgt">Informationen folgen</span></dd>
+      <dt>Abbauzeiten</dt><dd>Dienstag, 9. Februar 2027, 17:00 – 19:00 Uhr<br>Spätere Abholungen sind mit der Organisation abzusprechen.</dd>
       <dt>Fahrzeug</dt><dd><span class="folgt">Informationen folgen</span></dd>
       <dt>Buchungscode</dt><dd><span class="folgt">Informationen folgen</span></dd>
       <dt>Früheste / späteste Einfahrt</dt><dd><span class="folgt">Informationen folgen</span></dd>
@@ -291,7 +305,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   /* Listen: hier die Positionen eintragen, z. B. "Hochdruckreiniger XY (2 Stück)" */
   var LISTEN={
     maschinen:["Gansow Gmatic 50 BTX 60","Kohlhoff-Sondi-Wand","Lagafors Low Pressure System"],
-    material:[]
+    material:["SONDI-Fahne","Lagafors Broschüre","Kohlhoff Broschüre","Gansow Gmatic Broschüre","Biberli","Getränke","2x A4 Maschinenbeschriftung"]
   };
 
   function laden(k){try{return JSON.parse(localStorage.getItem('cheese27-'+k))||{};}catch(e){return {};}}
