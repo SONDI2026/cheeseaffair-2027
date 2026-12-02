@@ -40,6 +40,10 @@ nav.menu a:hover{background:var(--grau)}
 .pruefen{color:#b4510d;font-weight:600}
 .knopf{display:inline-block;background:var(--blau);color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;padding:8px 16px;border-radius:6px;margin-top:6px}
 .knopf:hover{background:#0f3a7a}
+.knopf.zweit{background:var(--weiss);color:var(--blau);border:2px solid var(--blau);padding:6px 16px;margin-left:6px}
+.knopf.zweit:hover{background:var(--grau)}
+.hotel.gebucht{background:var(--weiss);border-color:var(--blau);max-width:640px}
+.marke{display:inline-block;vertical-align:middle;margin-left:8px;background:var(--orange);color:#fff;font-size:.72rem;font-weight:700;padding:2px 10px;border-radius:12px}
 .tabelle{width:100%;border-collapse:collapse}
 .tabelle th,.tabelle td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--linie)}
 .tabelle th{background:var(--grau);color:var(--blau);font-size:.85rem}
@@ -189,9 +193,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <thead><tr><th scope="col">Name</th><th scope="col">Funktion</th></tr></thead>
       <tbody>
         <tr><td>Thomas Corleis</td><td>Standmitarbeiter</td></tr>
-        <tr><td>Werner Bächtiger</td><td>Standmitarbeiter</td></tr>
         <tr><td>Olga Tsyplakova</td><td>Marketing</td></tr>
         <tr><td>Jara Haffter</td><td>Organisation</td></tr>
+        <tr><td>Michael Diem</td><td>Aufbau</td></tr>
+        <tr><td>Leno Weishaupt</td><td>Aufbau</td></tr>
       </tbody>
     </table>
   </section>
@@ -220,9 +225,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <dl class="daten">
       <dt>Aufbauzeiten</dt><dd>Sonntag, 7. Februar 2027, 16:00 – 20:00 Uhr<br>Montagmorgen, 8. Februar 2027, 07:00 – 09:00 Uhr</dd>
       <dt>Fahrzeug</dt><dd><span class="folgt">Informationen folgen</span></dd>
-      <dt>Buchungscode</dt><dd><span class="folgt">Informationen folgen</span></dd>
       <dt>Abfahrt</dt><dd><span class="folgt">Informationen folgen</span></dd>
-      <dt>Früheste / späteste Einfahrt</dt><dd><span class="folgt">Informationen folgen</span></dd>
       <dt>Team</dt><dd><span class="folgt">Informationen folgen</span></dd>
     </dl>
   </section>
@@ -232,8 +235,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <dl class="daten">
       <dt>Abbauzeiten</dt><dd>Dienstag, 9. Februar 2027, 17:00 – 19:00 Uhr<br>Spätere Abholungen sind mit der Organisation abzusprechen.</dd>
       <dt>Fahrzeug</dt><dd><span class="folgt">Informationen folgen</span></dd>
-      <dt>Buchungscode</dt><dd><span class="folgt">Informationen folgen</span></dd>
-      <dt>Früheste / späteste Einfahrt</dt><dd><span class="folgt">Informationen folgen</span></dd>
       <dt>Rücktransport</dt><dd><span class="folgt">Informationen folgen</span></dd>
     </dl>
   </section>
@@ -253,30 +254,23 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
   <section class="karte breit" id="hotel">
     <h2>Hotel &amp; Reservationen</h2>
-    <p>Zwei Vorschläge für die Übernachtung vom 8. auf den 9. Februar 2027. Es ist noch nichts reserviert.</p>
-    <div class="hotels">
-      <article class="hotel">
-        <h3>Variante 1: B&amp;B Amsel und Meise</h3>
-        <dl class="daten">
-          <dt>Ort</dt><dd>Suhr, bei Aarau</dd>
-          <dt>Frühstück</dt><dd>Inbegriffen</dd>
-          <dt>Zimmer</dt><dd>Einzelzimmer mit Badezimmer</dd>
-          <dt>Parkplatz</dt><dd>Kostenlos</dd>
-        </dl>
-        <p><a class="knopf" href="https://www.booking.com/hotel/ch/b-amp-b-amsel-und-meise-privates-zimmer-mit-gemeinschaftsraumen.de.html?checkin=2027-02-08&amp;checkout=2027-02-09&amp;group_adults=1&amp;no_rooms=1" target="_blank" rel="noopener">Auf Booking.com ansehen</a></p>
-      </article>
-      <article class="hotel">
-        <h3>Variante 2: Ascott Hotel &amp; Restaurant</h3>
-        <dl class="daten">
-          <dt>Adresse</dt><dd>Bibersteinerstrasse 4, 5022 Aarau, ca. 1 km vom Zentrum</dd>
-          <dt>Frühstück</dt><dd>Inbegriffen</dd>
-          <dt>Zimmer</dt><dd>Einzelzimmer mit Badezimmer</dd>
-          <dt>Parkplatz</dt><dd>Kostenlos</dd>
-        </dl>
-        <p><a class="knopf" href="https://www.booking.com/hotel/ch/ascott-amp-restaurant.de.html?checkin=2027-02-08&amp;checkout=2027-02-09&amp;group_adults=1&amp;no_rooms=1" target="_blank" rel="noopener">Auf Booking.com ansehen</a></p>
-      </article>
-    </div>
-    <h3>Reservationen SONDI-Team</h3>
+    <article class="hotel gebucht">
+      <h3>Hotel Sternen, Rohr (Aarau) <span class="marke">Gebucht</span></h3>
+      <dl class="daten">
+        <dt>Adresse</dt><dd>Hauptstrasse 68, 5032 Aarau</dd>
+        <dt>Zimmer</dt><dd>Einzelzimmer, Frühstück inbegriffen</dd>
+        <dt>Aufenthalt</dt><dd>1 Nacht, Montag, 8. Februar 2027 bis Dienstag, 9. Februar 2027</dd>
+        <dt>Check-in</dt><dd>Montag, 8. Februar 2027, ab 14:00 Uhr</dd>
+        <dt>Check-out</dt><dd>Dienstag, 9. Februar 2027, bis 20:00 Uhr</dd>
+        <dt>Stornierung</dt><dd>Kostenlos bis 7. Februar 2027, 18:00 Uhr</dd>
+        <dt>Gebucht auf</dt><dd>Jara Haffter</dd>
+      </dl>
+      <p>
+        <a class="knopf" href="https://www.sternen-rohr.ch/" target="_blank" rel="noopener">Hotel-Website</a>
+        <a class="knopf zweit" href="Hotel_Buchungsbestaetigung.pdf" download>Buchungsbestätigung (PDF)</a>
+      </p>
+    </article>
+    <h3>Weitere Reservationen SONDI-Team</h3>
     <span class="folgt">Informationen folgen</span>
   </section>
 
