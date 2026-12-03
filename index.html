@@ -40,7 +40,10 @@ nav.menu a:hover{background:var(--grau)}
 .pruefen{color:#b4510d;font-weight:600}
 .knopf{display:inline-block;background:var(--blau);color:#fff;text-decoration:none;font-weight:600;font-size:.9rem;padding:8px 16px;border-radius:6px;margin-top:6px}
 .knopf:hover{background:#0f3a7a}
+.knopf.klein{font-size:.82rem;padding:5px 12px;margin-top:0}
+.tickets td{vertical-align:middle}
 .knopf.zweit{background:var(--weiss);color:var(--blau);border:2px solid var(--blau);padding:6px 16px;margin-left:6px}
+.knopf.klein.zweit{padding:3px 12px}
 .knopf.zweit:hover{background:var(--grau)}
 .hotel.gebucht{background:var(--weiss);border-color:var(--blau);max-width:640px}
 .marke{display:inline-block;vertical-align:middle;margin-left:8px;background:var(--orange);color:#fff;font-size:.72rem;font-weight:700;padding:2px 10px;border-radius:12px}
@@ -196,7 +199,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         <tr><td>Olga Tsyplakova</td><td>Marketing</td></tr>
         <tr><td>Jara Haffter</td><td>Organisation</td></tr>
         <tr><td>Michael Diem</td><td>Aufbau</td></tr>
-        <tr><td>Leno Weishaupt</td><td>Aufbau</td></tr>
       </tbody>
     </table>
   </section>
@@ -204,7 +206,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <section class="karte breit" id="eintrittskarten">
     <h2>Eintrittskarten</h2>
     <h3>Ausstellerkarten SONDI-Team</h3>
-    <span class="folgt">Informationen folgen</span>
+    <table class="tabelle tickets">
+      <thead><tr><th scope="col">Name</th><th scope="col">Ticket speichern</th></tr></thead>
+      <tbody>
+        <tr><td>Thomas Corleis</td><td><a class="knopf klein" href="tickets/Ticket_Thomas_Corleis.pkpass">Apple Wallet</a> <a class="knopf klein zweit" href="tickets/Ticket_Thomas_Corleis.pdf" target="_blank" rel="noopener">PDF</a></td></tr>
+        <tr><td>Michael Diem</td><td><a class="knopf klein" href="tickets/Ticket_Michael_Diem.pkpass">Apple Wallet</a> <a class="knopf klein zweit" href="tickets/Ticket_Michael_Diem.pdf" target="_blank" rel="noopener">PDF</a></td></tr>
+        <tr><td>Jara Haffter</td><td><a class="knopf klein" href="tickets/Ticket_Jara_Haffter.pkpass">Apple Wallet</a> <a class="knopf klein zweit" href="tickets/Ticket_Jara_Haffter.pdf" target="_blank" rel="noopener">PDF</a></td></tr>
+      </tbody>
+    </table>
+    <p class="hinweis">«Apple Wallet» funktioniert auf dem iPhone. Auf Android-Geräten bitte das PDF verwenden. Tickets für weitere Teilnehmer: Informationen folgen.</p>
     <h3>Besuchertickets für Kunden und Partner</h3>
     <p>Persönlicher Promocode von SONDI: <span class="code">cheese27so094</span></p>
     <p>Das Ticketportal ist ab November 2026 online: <a href="https://www.cheeseaffair.ch/ticket" target="_blank" rel="noopener">cheeseaffair.ch/ticket</a></p>
@@ -223,10 +233,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <section class="karte breit" id="aufbau">
     <h2>Aufbauslot</h2>
     <dl class="daten">
-      <dt>Aufbauzeiten</dt><dd>Sonntag, 7. Februar 2027, 16:00 – 20:00 Uhr<br>Montagmorgen, 8. Februar 2027, 07:00 – 09:00 Uhr</dd>
-      <dt>Fahrzeug</dt><dd><span class="folgt">Informationen folgen</span></dd>
-      <dt>Abfahrt</dt><dd><span class="folgt">Informationen folgen</span></dd>
-      <dt>Team</dt><dd><span class="folgt">Informationen folgen</span></dd>
+      <dt>Aufbauzeit</dt><dd>Sonntag, 7. Februar 2027, 16:00 – 20:00 Uhr</dd>
+      <dt>Fahrzeug</dt><dd>Crafter</dd>
+      <dt>Abfahrt</dt><dd>15:00 Uhr</dd>
+      <dt>Team</dt><dd>Jara Haffter und Michael Diem</dd>
     </dl>
   </section>
 
@@ -234,7 +244,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <h2>Abbauslot</h2>
     <dl class="daten">
       <dt>Abbauzeiten</dt><dd>Dienstag, 9. Februar 2027, 17:00 – 19:00 Uhr<br>Spätere Abholungen sind mit der Organisation abzusprechen.</dd>
-      <dt>Fahrzeug</dt><dd><span class="folgt">Informationen folgen</span></dd>
+      <dt>Fahrzeug</dt><dd>Crafter</dd>
       <dt>Rücktransport</dt><dd><span class="folgt">Informationen folgen</span></dd>
     </dl>
   </section>
