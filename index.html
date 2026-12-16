@@ -180,7 +180,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <figure>
         <h3>Standskizze</h3>
         <a href="standskizze.png" target="_blank" rel="noopener" title="Standskizze in voller Grösse öffnen">
-          <img src="standskizze.png" alt="Standskizze mit Platzierung von Lagafors Low Pressure System, Kohlhoff-SONDI-Wand und Gansow Gmatic 50 BTX 60">
+          <img src="standskizze.png" alt="Standskizze mit Theke, Lagafors Satelit, Schlauchaufroller, Kohlhoff-SONDI-Wand und Gansow Gmatic 50 BTX 60">
         </a>
       </figure>
     </div>
@@ -198,9 +198,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <thead><tr><th scope="col">Name</th><th scope="col">Funktion</th></tr></thead>
       <tbody>
         <tr><td>Thomas Corleis</td><td>Standmitarbeiter</td></tr>
+        <tr><td>Werner Bächtiger</td><td>Standmitarbeiter</td></tr>
         <tr><td>Olga Tsyplakova</td><td>Marketing</td></tr>
-        <tr><td>Jara Haffter</td><td>Organisation</td></tr>
-        <tr><td>Michael Diem</td><td>Aufbau</td></tr>
+        <tr><td>Jara Haffter</td><td>Organisation / Aufbau</td></tr>
+        <tr><td>Michael Diem</td><td>Aufbau / Abbau</td></tr>
       </tbody>
     </table>
   </section>
@@ -248,7 +249,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <dt>Abbauzeiten</dt><dd>Dienstag, 9. Februar 2027, 17:00 – 19:00 Uhr<br>Spätere Abholungen sind mit der Organisation abzusprechen.</dd>
       <dt>Ankunft</dt><dd>An der Messe um 17:00 Uhr</dd>
       <dt>Fahrzeug</dt><dd>Crafter</dd>
-      <dt>Team</dt><dd>Thomas Corleis und Michael Diem</dd>
+      <dt>Team</dt><dd>Thomas Corleis, Michael Diem und Werner Bächtiger</dd>
     </dl>
   </section>
 
@@ -308,8 +309,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
   /* Listen: hier die Positionen eintragen, z. B. "Hochdruckreiniger XY (2 Stück)" */
   var LISTEN={
-    maschinen:["Gansow Gmatic 50 BTX 60","Kohlhoff-Sondi-Wand","Lagafors Low Pressure System"],
-    material:["SONDI-Fahne","Lagafors Broschüre","Kohlhoff Broschüre","Gansow Gmatic Broschüre","Biberli","Getränke","2x A4 Maschinenbeschriftung"]
+    maschinen:["Gansow Gmatic 50 BTX 60","Kohlhoff-Sondi-Wand","Lagafors Satelit","Schlauchaufroller (8544.200)"],
+    material:["SONDI-Fahne","Lagafors Broschüre","Kohlhoff Broschüre","Gansow Gmatic Broschüre","Biberli","Getränke","2x A4 Maschinenbeschriftung","Appenzeller 2x","Leiter"]
   };
 
   function laden(k){try{return JSON.parse(localStorage.getItem('cheese27-'+k))||{};}catch(e){return {};}}
